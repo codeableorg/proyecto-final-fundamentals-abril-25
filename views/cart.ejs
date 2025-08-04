@@ -1,0 +1,49 @@
+<section class="container">
+  <h1>Carrito de compras</h1>
+  <div>
+    <% if (cart) { %> <% cart.items.forEach(item => { %>
+    <div>
+      <div>
+        <img src="<%= item.product.imgSrc %>" alt="" />
+      </div>
+      <div>
+        <div>
+          <span><%= item.product.title %></span>
+          <button>🗑️</button>
+        </div>
+        <div>
+          <span>$<%= item.product.price.toFixed(2) %></span>
+          <div>
+            <form action="/cart/update" method="post">
+              <input
+                type="hidden"
+                name="productId"
+                value="<%= item.product.id %>"
+              />
+              <button name="action" value="decrement">-</button>
+            </form>
+            <span><%= item.quantity %></span>
+            <form action="/cart/update" method="post">
+              <input
+                type="hidden"
+                name="productId"
+                value="<%= item.product.id %>"
+              />
+              <button name="action" value="increment">+</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <% }) %>
+    <div>Total: $<%= cart.total %></div>
+    <div>
+      <a href="/checkout" class="button--primary button--xl"
+        >Continuar Compra</a
+      >
+    </div>
+    <% } else { %>
+    <p>No tienes items en tu carrito de compras</p>
+    <% } %>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+/* Settings */
+@import url(../css/01-settings/border.css);
+@import url(../css/01-settings/colors.css);
+@import url(../css/01-settings/spacing.css);
+@import url(../css/01-settings/width.css);
+@import url(../css/01-settings/typography.css);
+
+/* Generics */
+@import url(../css/03-generics/normalize.css);
+
+/* Elements */
+@import url(../css/04-elements/elements.css);
+@import url(../css/04-elements/form-elements.css);
+
+/* Objects */
+@import url(../css/05-objects/containers.css);
+
+/* Components */
+@import url(../css/06-components/category-card.css);
+@import url(../css/06-components/product-card.css);
+@import url(../css/06-components/main-header.css);
+@import url(../css/06-components/checkout-form.css);
+@import url(../css/06-components/hero-section.css);
+@import url(../css/06-components/button.css);
+@import url(../css/06-components/orders-section.css);
+
+/* Utilities */
+@import url(../css/07-utilities/utilities.css);

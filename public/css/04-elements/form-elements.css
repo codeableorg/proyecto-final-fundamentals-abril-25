@@ -1,0 +1,59 @@
+input:disabled {
+  opacity: 0.5;
+}
+
+input:not(input[type='checkbox']):not(input[type='radio']) {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--rounded-3);
+  color: var(--foreground);
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--outline);
+  outline-offset: var(--space-0-5);
+}
+
+input[type='checkbox'] {
+  width: var(--space-4);
+  height: var(--space-4);
+  border-radius: var(--rounded-1);
+}
+
+input[type='radio'] {
+  width: var(--space-4);
+  height: var(--space-4);
+  border-radius: var(--rounded-full);
+}
+
+input[type='radio']:checked {
+  border: 1px solid var(--primary-background);
+  padding: var(--space-0-5);
+}
+
+input[type='radio']:checked::after {
+  display: block;
+  content: '';
+  width: var(--space-2-5);
+  height: var(--space-2-5);
+  background-color: var(--primary-background);
+  border-radius: var(--rounded-full);
+}
+
+input[type='checkbox']:checked {
+  content: url(/assets/svg/check.svg);
+  padding: 2px;
+  background-color: var(--primary-background);
+}
+
+select {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--rounded-1);
+  background-image: url(/assets/svg/chevron-down.svg);
+  background-repeat: no-repeat;
+  background-position: center right var(--space-1);
+}
+
+::placeholder {
+  color: var(--muted-foreground);
+}

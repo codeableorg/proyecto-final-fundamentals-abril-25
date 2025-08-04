@@ -1,0 +1,28 @@
+/* Aquí se escribirán las clases de utilidad */
+.full-width {
+  width: 100%;
+}
+
+.mt-8 {
+  margin-top: var(--space-8);
+}
+
+.flex {
+  gap: 4rem;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 40rem) {
+  .flex {
+    display: flex;
+    flex-direction: row;
+  }
+}
+
+@media (prefers-reduced-motion) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

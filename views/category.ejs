@@ -1,0 +1,53 @@
+<section class="container">
+  <h1><%= category.title %></h1>
+  <p><%= category.description %></p>
+
+  <hr class="divider-lg" />
+
+  <div class="products-container">
+    <form action="">
+      <p>Precio</p>
+      <div class="product_filter__container">
+        <label class="field-container">
+          Min
+          <input name="min" type="number" min="0" />
+        </label>
+        <label class="field-container">
+          Max
+          <input name="max" type="number" min="1" />
+        </label>
+      </div>
+      <button class="button--secondary button--xl full-width">
+        Filtrar productos
+      </button>
+    </form>
+
+    <% if (products.length === 0) { %>
+    <div class="full-width">
+      <p>😭 No hay productos disponibles para tu seleccion</p>
+    </div>
+    <% } %>
+
+    <div class="container--grid">
+      <% products.forEach(product => { %>
+      <a href="/productos/<%= product.id %>">
+        <div
+          class="product-card <%= product.isOnSale && 'product-card--discount' %>"
+        >
+          <img
+            src="<%= product.imgSrc %>"
+            alt="Polo con logo de React"
+            width="100%"
+            class="product-card__image"
+          />
+          <div class="product-card__text-container">
+            <h2 class="product-card__title"><%= product.title %></h2>
+            <p class="product-card__description"><%= product.description %></p>
+            <strong class="product-card__price">$<%= product.price %></strong>
+          </div>
+        </div>
+      </a>
+      <% }) %>
+    </div>
+  </div>
+</section>

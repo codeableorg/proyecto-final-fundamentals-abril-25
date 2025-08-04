@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Polos",
+    "description": "Polos exclusivos con diseños que todo desarrollador querrá lucir. Ideales para llevar el código a donde vayas.",
+    "imageSrc": "/images/polos.png",
+    "imageAlt": "Hombre luciendo un polo azul",
+    "url": "/polos"
+  },
+  {
+    "title": "Tazas",
+    "description": "Tazas que combinan perfectamente con tu café matutino y tu pasión por la programación. ¡Empieza el día con estilo!",
+    "imageSrc": "/images/tazas.png",
+    "imageAlt": "Una taza con el texto Web Developer",
+    "url": "/tazas"
+  },
+  {
+    "title": "Stickers",
+    "description": "Personaliza tu espacio de trabajo con nuestros stickers únicos y muestra tu amor por el desarrollo web.",
+    "imageSrc": "/images/stickers.png",
+    "imageAlt": "Una laptop con muchos stickers",
+    "url": "/stickers"
+  }
+]

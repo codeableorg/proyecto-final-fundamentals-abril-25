@@ -1,0 +1,31 @@
+<section class="container">
+  <img src="<%= product.imgSrc %>" alt="" />
+  <div>
+    <div>
+      <h1><%= product.title %></h1>
+      <p>$<%= product.price %></p>
+      <p><%= product.description %></p>
+    </div>
+    <form action="/cart" method="post">
+      <button
+        name="id"
+        value="<%= product.id %>"
+        class="button--primary button--xl"
+      >
+        Agregar al Carrito
+      </button>
+    </form>
+    <% if (isAddedToCart) { %>
+    <p>Producto agregado al carrito</p>
+    <% } %>
+    <hr class="divider" />
+    <div>
+      <h2>Caracteristicas</h2>
+      <ul>
+        <% product.features.forEach(feature => { %>
+        <li><%= feature %></li>
+        <% }) %>
+      </ul>
+    </div>
+  </div>
+</section>

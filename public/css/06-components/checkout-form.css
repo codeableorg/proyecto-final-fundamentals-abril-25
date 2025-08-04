@@ -1,0 +1,32 @@
+.shipping-input-group {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.form-header {
+  margin-top: 0;
+  margin-bottom: var(--space-6);
+  font-size: var(--font-size-4-5);
+  line-height: var(--leading-7);
+  font-weight: 500;
+}
+
+.divider {
+  border: 1px solid var(--separator);
+  margin: var(--space-6) 0;
+}
+
+.divider-lg {
+  border: 1px solid var(--separator);
+  margin: var(--space-10) 0;
+}
+
+@media (min-width: 40rem) {
+  .shipping-input-group {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .shipping-input--span-2 {
+    grid-column: span 2;
+  }
+}

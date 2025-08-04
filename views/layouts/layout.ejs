@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="stylesheet" href="/css/index.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <nav class="top-nav">
+        <ul class="container top-nav__container">
+          <li><a class="top-nav__action" href="">Iniciar sesión</a></li>
+          <li><a class="top-nav__action" href="">Crear una cuenta</a></li>
+        </ul>
+      </nav>
+      <div class="container main-nav">
+        <a href="/" class="main-nav__logo">
+          <img src="/images/logo.svg" alt="Logo de Full Stock" />
+        </a>
+        <div class="main-nav__buttons-container">
+          <div class="main-nav__button">
+            <img
+              class="icono"
+              width="24"
+              height="24"
+              src="/images/search.svg"
+              alt="Icono de busqueda"
+            />
+          </div>
+          <div class="main-nav__button">
+            <img
+              width="24"
+              height="24"
+              src="/images/user.svg"
+              alt="Icono de busqueda"
+            />
+          </div>
+          <div class="divider--vertical"></div>
+          <a href="/cart">
+            <div class="main-nav__button">
+              <img
+                width="24"
+                height="24"
+                src="/images/cart.svg"
+                alt="Icono de busqueda"
+              />
+            </div>
+          </a>
+        </div>
+        <div class="divider--horizontal"></div>
+        <nav class="main-nav__links-container">
+          <ul class="main-nav__links-list">
+            <% categories.forEach(category => { %>
+            <li>
+              <a class="main-nav__link" href="<%= category.url %>"
+                ><%= category.title %></a
+              >
+            </li>
+            <% }) %>
+            <li><a class="main-nav__link" href="">Compañía</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main><%- body %></main>
+  </body>
+</html>

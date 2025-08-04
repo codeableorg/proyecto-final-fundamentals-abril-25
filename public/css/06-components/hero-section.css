@@ -1,0 +1,105 @@
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 
+ * Copiado desde animate.style
+ * https://animate.style/
+*/
+@keyframes pulso {
+  from {
+    -webkit-transform: scale3d(1, 1, 1);
+    transform: scale3d(1, 1, 1);
+  }
+
+  50% {
+    -webkit-transform: scale3d(1.05, 1.05, 1.05);
+    transform: scale3d(1.05, 1.05, 1.05);
+  }
+
+  to {
+    -webkit-transform: scale3d(1, 1, 1);
+    transform: scale3d(1, 1, 1);
+  }
+}
+
+:root {
+  --tiempo-aparecer: 700ms;
+}
+
+.hero {
+  background: no-repeat center url(/images/hero.jpg);
+  background-size: cover;
+  width: 100%;
+  height: calc(100vh - 8.5rem);
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  background-color: var(--neutral-a7);
+  position: absolute;
+  inset: 0;
+}
+
+.hero__content {
+  width: 100%;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+  color: var(--white);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.hero__title {
+  margin-top: 0;
+  margin-bottom: var(--space-4);
+  font-size: var(--font-size-9);
+  line-height: var(--leading-10);
+  font-weight: 700;
+
+  animation: aparecer var(--tiempo-aparecer);
+}
+
+.hero__subtitle {
+  font-size: var(--font-size-5);
+  line-height: var(--leading-7);
+  font-weight: 400;
+  margin-bottom: var(--space-8);
+
+  animation: aparecer var(--tiempo-aparecer);
+  animation-delay: var(--tiempo-aparecer);
+  animation-fill-mode: backwards;
+}
+
+.button__animation {
+  animation: aparecer var(--tiempo-aparecer), pulso 500ms;
+  animation-iteration-count: 1, 2;
+  animation-delay: calc(2 * var(--tiempo-aparecer)),
+    calc(2 * var(--tiempo-aparecer));
+  animation-fill-mode: backwards, backwards;
+}
+
+@media (min-width: 40rem) {
+  .hero__content {
+    max-width: var(--width-3xl);
+  }
+}
+
+@media (min-width: 60rem) {
+  .hero__title {
+    font-size: var(--font-size-15);
+    line-height: var(--leading-none);
+  }
+}

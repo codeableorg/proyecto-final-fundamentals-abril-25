@@ -1,0 +1,105 @@
+<section class="checkout-container">
+  <div class="container flex">
+    <form class="form-section">
+      <div>
+        <h2 class="form-header">Información de contacto</h2>
+        <label class="field-container">
+          Correo electrónico
+          <input name="email" placeholder="email@example.com" type="email" />
+        </label>
+      </div>
+
+      <hr class="divider" />
+
+      <div>
+        <h2 class="form-header">Información de envío</h2>
+        <div class="shipping-input-group">
+          <label class="field-container">
+            Nombre
+            <input name="nombre" placeholder="John" type="text" />
+          </label>
+          <label class="field-container">
+            Apellido
+            <input name="apellido" placeholder="Doe" type="text" />
+          </label>
+          <label class="field-container shipping-input--span-2">
+            Compañía
+            <input name="compañia" placeholder="Acme Inc" type="text" />
+          </label>
+          <label class="field-container shipping-input--span-2">
+            Dirección
+            <input name="direccion" type="text" />
+          </label>
+          <label class="field-container">
+            Ciudad
+            <input name="ciudad" type="text" />
+          </label>
+          <label class="field-container">
+            País
+            <select name="select-field">
+              <option disabled selected>Select</option>
+              <option value="AR">Argentina</option>
+              <option value="BO">Bolivia</option>
+              <option value="BR">Brasil</option>
+              <option value="CL">Chile</option>
+              <option value="CO">Colombia</option>
+              <option value="CR">Costa Rica</option>
+              <option value="CU">Cuba</option>
+              <option value="DO">República Dominicana</option>
+              <option value="EC">Ecuador</option>
+              <option value="SV">El Salvador</option>
+              <option value="GT">Guatemala</option>
+              <option value="HN">Honduras</option>
+              <option value="MX">México</option>
+              <option value="NI">Nicaragua</option>
+              <option value="PA">Panamá</option>
+              <option value="PY">Paraguay</option>
+              <option value="PE">Perú</option>
+              <option value="PR">Puerto Rico</option>
+              <option value="UY">Uruguay</option>
+              <option value="VE">Venezuela</option>
+            </select>
+          </label>
+          <label class="field-container">
+            Provincia/Estado
+            <input name="provincia" type="text" />
+          </label>
+          <label class="field-container">
+            Código postal
+            <input name="postal" type="number" />
+          </label>
+          <label class="field-container shipping-input--span-2">
+            Teléfono
+            <input name="telefono" type="tel" />
+          </label>
+        </div>
+      </div>
+      <button class="button--primary button--xl full-width mt-8">
+        Confirmar orden
+      </button>
+    </form>
+    <div class="orders-section">
+      <h2 class="form-header">Resumen de la orden</h2>
+      <div class="orders">
+        <% cart.items.forEach((item) => { %>
+        <div class="order-item">
+          <div class="order-item__img">
+            <img src="<%= item.product.imgSrc %>" alt="" />
+          </div>
+          <div class="order-item__content">
+            <span class="order-item__title"><%= item.product.title %></span>
+            <span class="order-item__description"
+              ><%= item.quantity %> x $<%= item.product.price.toFixed(2)
+              %></span
+            >
+          </div>
+        </div>
+        <%})%>
+        <div class="order-total">
+          <span>Total:</span>
+          <span>$<%= cart.total %></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

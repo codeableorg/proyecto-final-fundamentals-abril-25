@@ -1,0 +1,40 @@
+<section class="hero">
+  <div class="hero__content">
+    <h1 class="hero__title">Nuevos productos disponibles</h1>
+    <p class="hero__subtitle">
+      Un pequeño lote de increíbles productos acaba de llegar. Agrega tus
+      favoritos al carrito antes que se agoten.
+    </p>
+    <button class="button--primary button--xl button__animation">
+      Compra ahora
+    </button>
+  </div>
+</section>
+
+<section class="container categories-container">
+  <h2>Compra por categoria</h2>
+  <p>
+    Explora nuestra selección de productos especialmente diseñados para
+    desarrolladores web. Encuentra lo que buscas navegando por nuestras
+    categorías de polos, tazas, stickers y más.
+  </p>
+  <div class="container--flex">
+    <% categories.forEach(category => { %>
+    <a href="<%= category.url %>">
+      <div class="category-card">
+        <div class="category-card__image-container">
+          <img
+            src="<%= category.imageSrc %>"
+            alt="<%= category.imageAlt %>"
+            width="100%"
+            height="480px"
+            class="category-card__image"
+          />
+        </div>
+        <h3 class="category-card__title"><%= category.title %></h3>
+        <p class="category-card__description"><%= category.description %></p>
+      </div>
+    </a>
+    <% }) %>
+  </div>
+</section>

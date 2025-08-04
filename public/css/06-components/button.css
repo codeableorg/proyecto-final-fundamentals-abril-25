@@ -1,0 +1,75 @@
+/* Size variations */
+.button--sm {
+  padding: var(--space-1) var(--space-2);
+  font-size: var(--font-size-3);
+  line-height: var(--leading-4);
+}
+
+.button--base {
+  padding: var(--space-1-5) var(--space-2-5);
+  font-size: var(--font-size-3-5);
+  line-height: var(--leading-5);
+}
+
+.button--lg {
+  padding: var(--space-2-5) var(--space-3-5);
+  font-size: var(--font-size-3-5);
+  line-height: var(--leading-5);
+}
+
+.button--xl {
+  padding: var(--space-3) var(--space-8);
+  font-size: var(--font-size-4);
+  line-height: var(--leading-6);
+}
+
+.button--sm svg,
+.button--base svg,
+.button--lg svg {
+  width: var(--space-4);
+  height: var(--space-4);
+}
+
+.button--xl svg {
+  width: var(--space-5);
+  height: var(--space-5);
+}
+
+/* Type variations */
+.button--primary {
+  background-color: var(--primary-background);
+  color: var(--primary-foreground);
+}
+
+.button--primary:hover {
+  background-color: var(--primary-background-hover);
+}
+
+.button--secondary {
+  background-color: var(--secondary-background);
+  color: var(--secondary-foreground);
+}
+
+.button--secondary:hover {
+  background-color: var(--secondary-background-hover);
+}
+
+.button--outline {
+  background-color: var(--background);
+  color: var(--muted-foreground);
+  border: 1px solid var(--border);
+}
+
+.button--outline:hover {
+  background-color: var(--muted-background);
+  border: 1px solid var(--border-hover);
+}
+
+.button--ghost {
+  background-color: var(--background);
+  color: var(--muted-foreground);
+}
+
+.button--ghost:hover {
+  background-color: var(--muted-background);
+}
